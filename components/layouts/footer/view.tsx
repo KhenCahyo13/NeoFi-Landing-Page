@@ -5,11 +5,10 @@ import Link from 'next/link';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { IconSend2 } from '@tabler/icons-react';
-import { Separator } from '@/components/ui/separator';
 
 const FooterView = () => (
     <footer className="border-t border-white/10 bg-neutral-950/60 backdrop-blur-xl">
-        <ContentLayout className="py-8 md:pt-16 md:pb-8 lg:pt-24">
+        <ContentLayout className="pt-8 md:pt-16 lg:pt-24">
             <div className="grid gap-8 md:gap-0 md:grid-cols-3 lg:grid-cols-5">
                 <div className="flex items-center gap-x-3 h-fit">
                     <Image
@@ -79,10 +78,32 @@ const FooterView = () => (
                     </div>
                 </div>
             </div>
-            <Separator className="my-4 md:my-12" />
-            <p className="text-muted-foreground text-sm text-center">
-                © {new Date().getFullYear()} NeoFi. All rights reserved.
-            </p>
+            <div className="relative left-1/2 mt-6 h-20 w-screen -translate-x-1/2 overflow-hidden md:mt-8 md:h-28 lg:h-32">
+                {Array.from({ length: 11 }).map((_, index) => (
+                    <div
+                        key={index}
+                        className="pointer-events-none absolute inset-x-0 top-1/2 flex justify-center select-none"
+                        style={{
+                            transform: `translateY(calc(-62% + ${index * 4}px))`,
+                            opacity: 0.9 - index * 0.06,
+                        }}
+                    >
+                        <span
+                            className="w-screen text-center whitespace-nowrap leading-none font-mono text-[clamp(7rem,31vw,24rem)] font-black tracking-[0.02em]"
+                            style={{
+                                WebkitTextFillColor: 'transparent',
+                                WebkitTextStrokeWidth: '1px',
+                                WebkitTextStrokeColor:
+                                    index > 7
+                                        ? 'rgba(34, 211, 238, 0.35)'
+                                        : 'rgba(99, 102, 241, 0.32)',
+                            }}
+                        >
+                            NEOFI
+                        </span>
+                    </div>
+                ))}
+            </div>
         </ContentLayout>
     </footer>
 );
