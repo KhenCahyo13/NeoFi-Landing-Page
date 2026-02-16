@@ -1,18 +1,18 @@
 export const navItems = [
     {
         label: 'Home',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Features',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Testimonial',
-        href: '/'
+        href: '/',
     },
     {
         label: 'FAQ',
-        href: '/'
-    }
+        href: '/',
+    },
 ];

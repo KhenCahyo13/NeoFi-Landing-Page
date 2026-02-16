@@ -1,56 +1,56 @@
 export const quickLinks = [
     {
         label: 'Home',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Features',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Community',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Support',
-        href: '/'
-    }
+        href: '/',
+    },
 ];
 
 export const helps = [
     {
         label: 'Contact Us',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Privacy Policy',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Terms of Service',
-        href: '/'
+        href: '/',
     },
     {
         label: 'FAQs',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Forum',
-        href: '/'
-    }
-]
+        href: '/',
+    },
+];
 
 export const socialLinks = [
     {
         label: 'Twitter',
-        href: '/'
+        href: '/',
     },
     {
         label: 'Discord',
-        href: '/'
+        href: '/',
     },
     {
         label: 'GitHub',
-        href: '/'
-    }
+        href: '/',
+    },
 ];
