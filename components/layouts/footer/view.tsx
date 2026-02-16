@@ -95,8 +95,8 @@ const FooterView = () => (
                                 WebkitTextStrokeWidth: '1px',
                                 WebkitTextStrokeColor:
                                     index > 7
-                                        ? 'rgba(34, 211, 238, 0.35)'
-                                        : 'rgba(99, 102, 241, 0.32)',
+                                        ? 'color-mix(in oklab, var(--primary) 78%, var(--foreground) 22%)'
+                                        : 'color-mix(in oklab, var(--muted-foreground) 58%, var(--primary) 42%)',
                             }}
                         >
                             NEOFI
