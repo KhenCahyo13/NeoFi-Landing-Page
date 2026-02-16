@@ -19,7 +19,7 @@ const NavigationView = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     return (
-        <div className="fixed top-0 z-50 w-full bg-neutral-950">
+        <div className="fixed top-0 z-50 w-full border-b border-white/10 bg-neutral-950/60 backdrop-blur-xl">
             <div className="px-4 py-4 md:px-16 lg:px-28">
                 <div className="flex items-center justify-between">
                     <div className="flex items-center gap-x-3">

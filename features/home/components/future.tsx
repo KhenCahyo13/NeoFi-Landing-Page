@@ -23,7 +23,7 @@ const Future = () => {
           <Badge variant="outline" className="mb-2 text-primary">
             Future
           </Badge>
-          <h2 className="text-center text-3xl font-mono font-semibold">
+          <h2 className="text-center text-3xl font-mono font-semibold md:text-4xl">
             The Future Of Blockchain Technology
           </h2>
           <p className="text-center leading-relaxed text-muted-foreground md:max-w-lg">
@@ -32,7 +32,7 @@ const Future = () => {
             technology.
           </p>
         </motion.div>
-        <div className="grid md:grid-cols-2 md:items-center">
+        <div className="grid gap-8 md:grid-cols-2 md:items-center">
           <motion.div
             className="justify-self-center md:justify-self-start"
             initial={{ opacity: 0, scale: 0.9, rotate: -2 }}
@@ -64,16 +64,19 @@ const Future = () => {
             {future.map((item, index) => (
               <motion.div
                 key={item.title}
-                className="rounded-md bg-linear-to-r from-neutral-600 to-secondary p-0.5"
+                className="rounded-2xl bg-linear-to-r from-cyan-200/20 via-white/10 to-primary/45 p-[1px]"
                 initial={{ opacity: 0, x: 24 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.35 }}
                 transition={{ duration: 0.45, delay: index * 0.08, ease: "easeOut" }}
+                whileHover={{ x: 6 }}
               >
-                <Card className="rounded-md border-none bg-neutral-950">
+                <Card className="glass-panel rounded-2xl border-none">
                   <CardContent className="flex flex-col gap-y-3">
                     <div className="flex items-center gap-x-4">
-                      <item.icon className="size-8 text-primary" />
+                      <div className="rounded-xl border border-primary/30 bg-primary/10 p-2.5">
+                        <item.icon className="size-6 text-primary" />
+                      </div>
                       <h3 className="text-lg font-semibold">{item.title}</h3>
                     </div>
                     <p className="leading-relaxed text-muted-foreground">

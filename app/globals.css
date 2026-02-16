@@ -122,5 +122,46 @@
   }
   body {
     @apply bg-background text-foreground;
+    background-image:
+      radial-gradient(circle at 15% 20%, oklch(0.75 0.2 150 / 0.16), transparent 24rem),
+      radial-gradient(circle at 88% 12%, oklch(0.72 0.18 215 / 0.2), transparent 26rem),
+      linear-gradient(180deg, oklch(0.16 0.01 250), oklch(0.13 0.01 250));
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .web3-grid {
+    background-image:
+      linear-gradient(to right, oklch(1 0 0 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(1 0 0 / 0.06) 1px, transparent 1px);
+    background-size: 42px 42px;
+    mask-image: radial-gradient(circle at center, black, transparent 80%);
+  }
+
+  .glass-panel {
+    background: oklch(0.22 0.01 250 / 0.62);
+    backdrop-filter: blur(12px);
+    border: 1px solid oklch(1 0 0 / 0.12);
+  }
+
+  .web3-orb {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(40px);
+    animation: web3-float 11s ease-in-out infinite;
+    pointer-events: none;
+  }
+}
+
+@keyframes web3-float {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-24px) scale(1.06);
+    opacity: 0.62;
   }
 }

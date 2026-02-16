@@ -4,7 +4,8 @@ import { motion } from "motion/react";
 import Image from "next/image";
 
 const Partners = () => (
-  <div className="flex w-full flex-col gap-y-8 bg-neutral-900/70 py-8 md:py-8">
+  <div className="relative flex w-full flex-col gap-y-8 bg-neutral-900/70 py-8 md:py-8">
+    <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-primary/50 to-transparent" />
     <motion.h2
       className="text-center font-semibold text-muted-foreground"
       initial={{ opacity: 0, y: 20 }}
@@ -22,7 +23,7 @@ const Partners = () => (
           whileInView={{ opacity: 1, scale: 1, y: 0 }}
           viewport={{ once: true, amount: 0.5 }}
           transition={{ duration: 0.35, delay: index * 0.07 }}
-          whileHover={{ scale: 1.06 }}
+          whileHover={{ scale: 1.08, y: -2 }}
         >
           <Image
             src={`/assets/partners/partner-${index + 1}.png`}

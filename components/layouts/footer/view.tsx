@@ -8,7 +8,7 @@ import { IconSend2 } from '@tabler/icons-react';
 import { Separator } from '@/components/ui/separator';
 
 const FooterView = () => (
-    <footer>
+    <footer className="border-t border-white/10 bg-neutral-950/60 backdrop-blur-xl">
         <ContentLayout className="py-8 md:pt-16 md:pb-8 lg:pt-24">
             <div className="grid gap-8 md:gap-0 md:grid-cols-3 lg:grid-cols-5">
                 <div className="flex items-center gap-x-3 h-fit">

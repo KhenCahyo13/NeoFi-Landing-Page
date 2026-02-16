@@ -19,7 +19,7 @@ const Testimonial = () => (
         <Badge variant="outline" className="mb-2 text-primary">
           Testimonial
         </Badge>
-        <h2 className="text-center text-3xl font-mono font-semibold">
+        <h2 className="text-center text-3xl font-mono font-semibold md:text-4xl">
           Trusted by Innovators
         </h2>
         <p className="text-center leading-relaxed text-muted-foreground md:max-w-lg">
@@ -31,14 +31,14 @@ const Testimonial = () => (
         {Array.from({ length: 9 }).map((_, index) => (
           <motion.div
             key={index}
-            className="rounded-md bg-linear-to-r from-neutral-600 to-secondary p-0.5"
+            className="rounded-2xl bg-linear-to-r from-cyan-300/20 via-white/10 to-primary/35 p-[1px]"
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.4, delay: (index % 3) * 0.09, ease: "easeOut" }}
-            whileHover={{ y: -5, scale: 1.01 }}
+            whileHover={{ y: -6, scale: 1.015 }}
           >
-            <Card className="rounded-md border-none bg-neutral-950">
+            <Card className="glass-panel rounded-2xl border-none">
               <CardContent className="flex flex-col gap-y-4">
                 <p className="leading-relaxed text-muted-foreground">
                   &quot;Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil,

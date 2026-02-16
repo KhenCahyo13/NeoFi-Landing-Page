@@ -19,7 +19,7 @@ const Features = () => (
         <Badge variant="outline" className="mb-2 text-primary">
           Features
         </Badge>
-        <h2 className="text-center text-3xl font-mono font-semibold">
+        <h2 className="text-center text-3xl font-mono font-semibold md:text-4xl">
           Future Breakdown
         </h2>
         <p className="text-center leading-relaxed text-muted-foreground md:max-w-lg">
@@ -31,16 +31,18 @@ const Features = () => (
         {features.map((feature, index) => (
           <motion.div
             key={feature.title}
-            className="rounded-md bg-linear-to-r from-neutral-600 to-secondary p-0.5"
+            className="rounded-2xl bg-linear-to-r from-white/20 to-primary/20 p-px"
             initial={{ opacity: 0, y: 40, scale: 0.95 }}
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.45, delay: index * 0.08, ease: "easeOut" }}
-            whileHover={{ y: -6, scale: 1.01 }}
+            whileHover={{ y: -8, scale: 1.02 }}
           >
-            <Card className="h-full rounded-md border-none bg-neutral-950 md:py-8 lg:py-12">
+            <Card className="glass-panel h-full rounded-2xl border-none md:py-8 lg:py-12">
               <CardContent className="flex flex-col items-center gap-y-2">
-                <feature.icon className="size-8 text-primary" />
+                <div className="mb-1 rounded-xl border border-primary/30 bg-primary/10 p-3">
+                  <feature.icon className="size-7 text-primary" />
+                </div>
                 <h3 className="mt-4 text-lg font-semibold">{feature.title}</h3>
                 <p className="text-center leading-relaxed text-muted-foreground">
                   {feature.description}
